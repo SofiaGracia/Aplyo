@@ -1,0 +1,25 @@
+{
+  "name": "aplyo",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/SofiaGracia/Aplyo#readme",
+  "bugs": {
+    "url": "https://github.com/SofiaGracia/Aplyo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SofiaGracia/Aplyo.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.38.0"
+  },
+  "keywords": []
+}
